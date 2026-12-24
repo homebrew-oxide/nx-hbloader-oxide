@@ -23,13 +23,20 @@ nx-hbloader-oxide starts homebrew on the Nintendo Switch, a Rust rewrite of [nx-
 You need:
 
 - [rustup](https://rustup.rs/). It reads `rust-toolchain.toml` and installs the nightly toolchain that the project names.
-- `make`, and `elf2nso`, `npdmtool` and `build_pfs0` in `PATH`. They come from [switch-tools-oxide](https://github.com/homebrew-oxide/switch-tools-oxide) or from the devkitPro package `switch-tools`. The devkitA64 compiler is not needed.
+- `make`, and `elf2nso`, `npdmtool` and `build_pfs0` from [switch-tools-oxide](https://github.com/homebrew-oxide/switch-tools-oxide). devkitPro is not needed.
 
-The dependencies are paths, so clone [libnx-oxide](https://github.com/homebrew-oxide/libnx-oxide) next to this repository.
+```sh
+# The build tools, into ~/.cargo/bin
+cargo install --locked --git https://github.com/homebrew-oxide/switch-tools-oxide switch-tools
+```
 
 ## Quick start
 
 ```sh
+# Get the loader. Cargo fetches the libraries.
+git clone https://github.com/homebrew-oxide/nx-hbloader-oxide
+cd nx-hbloader-oxide
+
 # Build hbl.nsp
 make
 ```
