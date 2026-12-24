@@ -38,9 +38,9 @@ To use it on a console with [Atmosphère](https://github.com/Atmosphere-NX/Atmos
 
 1. Keep a copy of `atmosphere/hbl.nsp` from the SD card.
 2. Replace the file with your `hbl.nsp`.
-3. Put the `.nro` of a homebrew menu at `hbmenu.nro` on the SD card.
+3. Put the `.nro` of a homebrew menu, such as [nx-hbmenu-oxide](https://github.com/homebrew-oxide/nx-hbmenu-oxide), at `hbmenu.nro` on the SD card.
 
-The loader is tested in the Eden emulator, as an application and as an applet, with programs built with libnx. It has not run on a real console. The emulator does not report exceptions to programs, so that part only ran with a simulated exception. The code for system versions before 9.0.0 is untested.
+The loader is tested in the Eden emulator, as an application and as an applet, with programs built with libnx. As an application it also ran nx-hbmenu and nx-hbmenu-oxide. It has not run on a real console. The emulator does not report exceptions to programs, so that part only ran with a simulated exception. The code for system versions before 9.0.0 is untested.
 
 ## Settings
 
