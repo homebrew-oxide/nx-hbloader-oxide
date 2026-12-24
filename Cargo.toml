@@ -21,3 +21,11 @@ panic = "abort"
 panic = "abort"
 opt-level = "s"
 lto = true
+
+[workspace.dependencies]
+bytemuck = "1"
+hbl-core = { path = "crates/hbl-core" }
+nx = { path = "../libnx-oxide/crates/nx", default-features = false, features = ["global-allocator"] }
+nx-format = { path = "../libnx-oxide/crates/nx-format" }
+nx-sf = { path = "../libnx-oxide/crates/nx-sf" }
+nx-sys = { path = "../libnx-oxide/crates/nx-sys" }

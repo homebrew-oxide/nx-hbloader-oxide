@@ -1,0 +1,16 @@
+[package]
+name = "hbl-core"
+description = "The rules of the homebrew loader that do not need a console"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+nx-format.workspace = true
+nx-sf.workspace = true
+nx-sys.workspace = true
+
+[lints]
+workspace = true
