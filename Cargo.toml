@@ -25,7 +25,7 @@ lto = true
 [workspace.dependencies]
 bytemuck = "1"
 hbl-core = { path = "crates/hbl-core" }
-nx = { path = "../libnx-oxide/crates/nx", default-features = false, features = ["global-allocator"] }
-nx-format = { path = "../libnx-oxide/crates/nx-format" }
-nx-sf = { path = "../libnx-oxide/crates/nx-sf" }
-nx-sys = { path = "../libnx-oxide/crates/nx-sys" }
+nx = { git = "https://github.com/homebrew-oxide/libnx-oxide", default-features = false, features = ["global-allocator"] }
+nx-format = { git = "https://github.com/homebrew-oxide/libnx-oxide" }
+nx-sf = { git = "https://github.com/homebrew-oxide/libnx-oxide" }
+nx-sys = { git = "https://github.com/homebrew-oxide/libnx-oxide" }

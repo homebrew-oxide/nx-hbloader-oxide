@@ -52,6 +52,7 @@ dependencies = [
 [[package]]
 name = "nx"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -66,10 +67,12 @@ dependencies = [
 [[package]]
 name = "nx-crypto"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 
 [[package]]
 name = "nx-display"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -81,6 +84,7 @@ dependencies = [
 [[package]]
 name = "nx-format"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bytemuck",
 ]
@@ -88,6 +92,7 @@ dependencies = [
 [[package]]
 name = "nx-nvidia"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -98,6 +103,7 @@ dependencies = [
 [[package]]
 name = "nx-services"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -108,6 +114,7 @@ dependencies = [
 [[package]]
 name = "nx-sf"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -116,6 +123,7 @@ dependencies = [
 [[package]]
 name = "nx-sys"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "nx-sf",

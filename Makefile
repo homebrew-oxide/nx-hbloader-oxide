@@ -1,4 +1,4 @@
-# Builds hbl.nsp. The tools come from switch-tools-oxide or from switch-tools.
+# Builds hbl.nsp. The tools come from switch-tools-oxide.
 
 ELF := target/aarch64-nintendo-switch-freestanding/release/hbl
 
