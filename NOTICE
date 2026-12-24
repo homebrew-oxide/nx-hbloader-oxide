@@ -1,0 +1,7 @@
+nx-hbloader-oxide is a Rust rewrite of nx-hbloader.
+
+Upstream: https://github.com/switchbrew/nx-hbloader
+Based on commit: 82b95122c5ae8dc059bf23893ba7623c72c86773 (v2.4.5)
+
+This is an altered version and not the original software. The upstream
+license and copyright notices apply and are kept in LICENSE.
